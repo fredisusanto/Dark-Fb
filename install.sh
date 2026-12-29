@@ -1,1 +1,3 @@
-pkg install python2;pip2 install bs4;pip2 install requests;pip2 install mechanize;pkg install openssh;pkg install php;git clone https://github.com/Mr-XsZ/Dark-Fb;cd Dark-Fb;python2 dark.py
+#!/bin/sh
+set -eu
+echo "Dark-Fb Safe hanya butuh Python 3. Jalankan: python3 dark.py"
